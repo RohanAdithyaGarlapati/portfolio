@@ -55,7 +55,8 @@ export default function Experience() {
                     >
                       <span
                         aria-hidden
-                        className="mt-[0.62em] h-px w-4 flex-none bg-muted"
+                        className="mt-[0.55em] h-1.5 w-1.5 flex-none rounded-full"
+                        style={{ background: "var(--accent)" }}
                       />
                       <span>{pt}</span>
                     </li>

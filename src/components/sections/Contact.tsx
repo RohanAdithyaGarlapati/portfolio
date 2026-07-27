@@ -15,7 +15,7 @@ export default function Contact() {
           <div className="col-span-6 lg:col-span-3">
             <div
               className="flex items-baseline gap-4 border-t pt-4"
-              style={{ borderColor: "rgba(239,235,226,0.28)" }}
+              style={{ borderColor: "var(--band-line-strong)" }}
             >
               <span className="num text-xs" style={{ color: "var(--accent)" }}>
                 05
@@ -63,7 +63,7 @@ export default function Contact() {
 
         <div
           className="mt-20 grid grid-cols-6 gap-x-6 gap-y-10 border-t pt-8 lg:grid-cols-12"
-          style={{ borderColor: "rgba(239,235,226,0.2)" }}
+          style={{ borderColor: "var(--band-line)" }}
         >
           <div className="col-span-3 lg:col-span-3">
             <p className="label mb-3">Elsewhere</p>
@@ -84,11 +84,8 @@ export default function Contact() {
           </div>
 
           <div className="col-span-3 lg:col-span-3">
-            <p className="label mb-3">Based in</p>
-            <p className="serif text-lg">{profile.location}</p>
-            <p className="mt-1 text-sm" style={{ color: "rgba(239,235,226,0.6)" }}>
-              {profile.availability}
-            </p>
+            <p className="label mb-3">Availability</p>
+            <p className="serif text-lg">{profile.availability}</p>
           </div>
 
           <div className="col-span-6 lg:col-span-3">
@@ -103,7 +100,7 @@ export default function Contact() {
 
           <div className="col-span-6 lg:col-span-3 lg:text-right">
             <p className="label mb-3">Colophon</p>
-            <p className="text-sm" style={{ color: "rgba(239,235,226,0.6)" }}>
+            <p className="text-sm" style={{ color: "var(--band-fg-soft)" }}>
               Set in Fraunces, Inter, and Space Grotesk. Built with Next.js.
             </p>
           </div>
@@ -111,7 +108,7 @@ export default function Contact() {
 
         <div
           className="mt-14 flex flex-col justify-between gap-2 md:flex-row"
-          style={{ color: "rgba(239,235,226,0.5)" }}
+          style={{ color: "var(--band-fg-faint)" }}
         >
           <span className="label">
             &copy; {year} {profile.name}

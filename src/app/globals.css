@@ -13,6 +13,35 @@
   --accent: #d6371a;
   --gutter: clamp(1.25rem, 4vw, 4.5rem);
   --maxw: 1680px;
+  /* Inverted footer band + nav veil, themed separately so both modes flip. */
+  --band-bg: #17150f;
+  --band-fg: #efebe2;
+  --band-fg-soft: rgba(239, 235, 226, 0.6);
+  --band-fg-faint: rgba(239, 235, 226, 0.5);
+  --band-line: rgba(239, 235, 226, 0.2);
+  --band-line-strong: rgba(239, 235, 226, 0.28);
+  --nav-veil: rgba(239, 235, 226, 0.8);
+  --grid-col: rgba(23, 21, 15, 0.045);
+}
+
+/* ---------- Dark theme --------------------------------------------------- */
+[data-theme="dark"] {
+  --paper: #121110;
+  --paper-deep: #1a1816;
+  --ink: #ffffff;
+  --ink-soft: #e8e5de;
+  --muted: #9a938a;
+  --line: rgba(255, 255, 255, 0.14);
+  --line-strong: rgba(255, 255, 255, 0.3);
+  --accent: #ff4f2e;
+  --band-bg: #efebe2;
+  --band-fg: #17150f;
+  --band-fg-soft: rgba(23, 21, 15, 0.6);
+  --band-fg-faint: rgba(23, 21, 15, 0.5);
+  --band-line: rgba(23, 21, 15, 0.2);
+  --band-line-strong: rgba(23, 21, 15, 0.28);
+  --nav-veil: rgba(18, 17, 16, 0.8);
+  --grid-col: rgba(255, 255, 255, 0.05);
 }
 
 * {
@@ -145,11 +174,11 @@ body::before {
   }
 }
 .grid-overlay-col {
-  border-left: 1px solid rgba(23, 21, 15, 0.045);
+  border-left: 1px solid var(--grid-col);
   height: 100%;
 }
 .grid-overlay-col:last-child {
-  border-right: 1px solid rgba(23, 21, 15, 0.045);
+  border-right: 1px solid var(--grid-col);
 }
 
 /* ---------- Custom cursor ----------------------------------------------- */
@@ -244,14 +273,20 @@ body::before {
 
 /* ---------- Inverted band ----------------------------------------------- */
 .invert-band {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--band-bg);
+  color: var(--band-fg);
 }
 .invert-band .label {
-  color: rgba(239, 235, 226, 0.55);
+  color: var(--band-fg-soft);
 }
 .invert-band .rule {
-  border-color: rgba(239, 235, 226, 0.2);
+  border-color: var(--band-line);
+}
+
+/* Smooth the flip between themes. */
+body,
+.invert-band {
+  transition: background-color 0.45s ease, color 0.45s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {

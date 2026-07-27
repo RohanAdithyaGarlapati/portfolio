@@ -19,7 +19,7 @@ export default function About() {
               style={{ fontSize: "clamp(1.6rem, 3.6vw, 3.5rem)" }}
             >
               <AnimatedText
-                text="I turn open-ended problems into machine learning systems that people can measure and trust."
+                text="I turn business questions into predictive models and data products that teams can measure and trust."
                 stagger={0.018}
               />
             </h3>

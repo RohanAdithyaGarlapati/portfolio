@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { profile } from "@/data/site";
+import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { label: "About", href: "/#about", n: "01" },
@@ -35,7 +36,7 @@ export default function Nav() {
     <header
       className="fixed inset-x-0 top-0 z-[200] transition-all duration-500"
       style={{
-        background: scrolled ? "rgba(239,235,226,0.8)" : "transparent",
+        background: scrolled ? "var(--nav-veil)" : "transparent",
         backdropFilter: scrolled ? "blur(12px)" : "none",
         borderBottom: `1px solid ${scrolled ? "var(--line)" : "transparent"}`,
       }}
@@ -63,8 +64,11 @@ export default function Nav() {
           >
             Resume
           </Link>
+          <ThemeToggle />
         </nav>
 
+        <div className="flex items-center gap-3 md:hidden">
+        <ThemeToggle />
         <button
           onClick={() => setOpen((v) => !v)}
           className="relative z-[210] flex h-10 w-10 flex-col items-center justify-center gap-1.5 md:hidden"
@@ -74,18 +78,19 @@ export default function Nav() {
           <span
             className="block h-px w-6 transition-all duration-400"
             style={{
-              background: open ? "var(--paper)" : "var(--ink)",
+              background: open ? "var(--band-fg)" : "var(--ink)",
               transform: open ? "translateY(3.5px) rotate(45deg)" : "none",
             }}
           />
           <span
             className="block h-px w-6 transition-all duration-400"
             style={{
-              background: open ? "var(--paper)" : "var(--ink)",
+              background: open ? "var(--band-fg)" : "var(--ink)",
               transform: open ? "translateY(-3.5px) rotate(-45deg)" : "none",
             }}
           />
         </button>
+        </div>
       </div>
 
       <AnimatePresence>
@@ -113,7 +118,7 @@ export default function Nav() {
                     href={l.href}
                     onClick={() => setOpen(false)}
                     className="flex items-baseline gap-4 border-b py-4"
-                    style={{ borderColor: "rgba(239,235,226,0.18)" }}
+                    style={{ borderColor: "var(--band-line)" }}
                   >
                     <span className="num text-xs" style={{ color: "var(--accent)" }}>
                       {l.n}

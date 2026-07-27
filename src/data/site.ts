@@ -8,23 +8,22 @@
 export const profile = {
   name: "Rohan Adithya Garlapati",
   shortName: "Adithya",
-  title: "AI / Machine Learning Engineer",
+  title: "Data Scientist",
   positioning:
-    "I build machine learning systems that are measured, explainable, and ready to ship.",
-  location: "Tampa, FL",
+    "I build machine learning solutions and predictive analytics that turn data into better business decisions.",
   availability: "Open to remote and relocation",
   email: "rohanadithyagarlapati@gmail.com",
   resumeHref: "/resume.pdf",
   about: [
-    "I am an AI and machine learning engineer based in Tampa, Florida, and open to remote work or relocation. My work spans the full path from data to a running service: framing a problem, building and evaluating models, and packaging the result behind an API that a team can actually use.",
-    "I care about systems that can be trusted. That means explainable models, honest evaluation with real statistics, and cost and latency budgets that hold up outside a notebook. Recent work has centered on large language model pipelines, applied machine learning in healthcare, and the tooling that keeps models reliable over time.",
-    "I recently completed a Master of Science in Data Intelligence at the University of South Florida, and I am continuing to build new AI projects.",
+    "I am a data scientist with more than three years of experience building machine learning solutions, predictive analytics models, and data-driven applications that improve business decision-making across customer analytics and forecasting initiatives.",
+    "At Tiger Analytics and Quantiphi I worked across the full path from raw data to a running model: churn prediction, demand forecasting, recommendation systems, and the scalable pipelines behind them, built with Python, SQL, Spark, and MLflow and served through FastAPI. I care about honest evaluation, reliable data, and models that hold up in production rather than only in a notebook.",
+    "I hold an M.S. in Data Intelligence from the University of South Florida, where I combined industry experience with advanced research to build practical, reliable AI and machine learning solutions.",
   ],
   socials: [
     { label: "GitHub", href: "https://github.com/RohanAdithyaGarlapati" },
     {
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/rohan-adithya-garlapati-05b742264",
+      href: "https://www.linkedin.com/in/rohan-garlapati/",
     },
     { label: "Email", href: "mailto:rohanadithyagarlapati@gmail.com" },
   ],
@@ -34,19 +33,18 @@ export type Experience = {
   role: string;
   org: string;
   period: string;
-  location?: string;
   points: string[];
 };
 
 export const experience: Experience[] = [
   {
-    role: "Data Scientist / Analyst, Project Manager, and Software Developer",
+    role: "Data Scientist / Analyst, Project Manager & Software Developer",
     org: "KCC Capital",
     period: "Dec 2025 – May 2026",
     points: [
       "Built Power BI dashboards that leadership used to guide investment decisions.",
-      "Built the Donna AI product website in React.",
-      "Worked across data, project management, and software development on the same initiatives.",
+      "Developed the Donna AI product website in React.",
+      "Worked across data analysis, project management, and software development on the same initiatives.",
     ],
   },
   {
@@ -54,33 +52,31 @@ export const experience: Experience[] = [
     org: "University of South Florida",
     period: "Jan 2026 – May 2026",
     points: [
-      "Built AI agents with Copilot Studio.",
+      "Built AI agents with Microsoft Copilot Studio.",
       "Ran cloud and AI workshops for the student community.",
     ],
   },
   {
-    role: "Research Assistant",
-    org: "University of South Florida",
-    period: "May 2025 – Aug 2025",
+    role: "Data Scientist",
+    org: "Tiger Analytics",
+    period: "Jun 2022 – Jul 2024",
     points: [
-      "Built a breast cancer detection machine learning pipeline.",
-      "Built an augmented and virtual reality hand-suture surgical training simulation in Unity.",
+      "Improved retention targeting accuracy by 18% with a customer churn model built on Python, SQL, and XGBoost.",
+      "Lifted demand forecast accuracy by 16% with TensorFlow models, helping inventory teams minimize stock imbalances.",
+      "Architected scalable ML pipelines on PostgreSQL, Apache Spark, and MLflow, cutting retraining effort and making experiments reproducible.",
+      "Served real-time predictions through FastAPI and tracked drift and feature stability to keep production models dependable.",
+      "Shipped executive-ready Power BI dashboards pairing predictive insights with operational metrics.",
     ],
   },
   {
-    role: "Machine Learning Intern",
-    org: "Intel Unnati",
-    period: "2023",
+    role: "Associate Data Scientist",
+    org: "Quantiphi",
+    period: "Apr 2021 – May 2022",
     points: [
-      "Built a mobile price prediction model reaching an R-squared of 0.89.",
-    ],
-  },
-  {
-    role: "Machine Learning Intern",
-    org: "Bharat Intern",
-    period: "2023",
-    points: [
-      "Worked on applied machine learning projects during the internship program.",
+      "Uncovered purchasing trends from customer transaction data with Python and SQL, sharpening segmentation and targeted marketing.",
+      "Engineered predictive features and Scikit-learn models that improved prediction reliability across customer analytics.",
+      "Selected dependable models through cross-validation, precision, recall, and ROC analysis.",
+      "Built interactive Tableau dashboards covering customer behavior, operations, and forecasting trends.",
     ],
   },
 ];
@@ -96,13 +92,13 @@ export const education: Education[] = [
   {
     degree: "MS, Data Intelligence",
     org: "University of South Florida",
-    period: "Graduated May 2026",
+    period: "Aug 2024 – May 2026",
     detail: "GPA 3.82",
   },
   {
-    degree: "BTech, Computer Science",
+    degree: "BTech, Computer Science & Engineering",
     org: "Malla Reddy College of Engineering and Technology",
-    period: "2024",
+    period: "Aug 2020 – May 2024",
     detail: "GPA 3.6",
   },
 ];
@@ -115,37 +111,51 @@ export type SkillGroup = {
 export const skills: SkillGroup[] = [
   {
     label: "Languages",
-    items: ["Python", "SQL", "R", "Java", "C++", "JavaScript / TypeScript", "Go"],
+    items: ["Python", "SQL", "TypeScript", "JavaScript", "Go"],
   },
   {
-    label: "Machine Learning",
-    items: ["PyTorch", "TensorFlow", "scikit-learn", "XGBoost", "SHAP", "NLTK", "spaCy"],
+    label: "Machine Learning & AI",
+    items: [
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "XGBoost",
+      "LightGBM",
+      "Time Series Forecasting",
+      "NLP",
+      "Statistical Modeling",
+    ],
   },
   {
-    label: "LLM / AI",
-    items: ["RAG", "Agents", "Prompt Engineering", "LLM Evaluation"],
-  },
-  {
-    label: "Data",
-    items: ["Pandas", "NumPy", "DuckDB"],
+    label: "Data Engineering",
+    items: [
+      "Apache Spark",
+      "Databricks",
+      "ETL Pipelines",
+      "Data Modeling",
+      "Pandas / NumPy / SciPy",
+    ],
   },
   {
     label: "Databases",
-    items: ["PostgreSQL", "MySQL", "SQLite"],
+    items: ["PostgreSQL", "Snowflake", "MySQL"],
+  },
+  {
+    label: "Cloud & Deployment",
+    items: ["AWS", "Azure", "FastAPI", "Docker", "MLflow", "REST APIs"],
   },
   {
     label: "Visualization",
-    items: ["Power BI", "Tableau"],
+    items: ["Power BI", "Tableau", "Matplotlib", "Plotly"],
   },
   {
-    label: "Cloud / MLOps",
+    label: "Methodologies",
     items: [
-      "AWS (S3, boto3)",
-      "Azure",
-      "Docker",
-      "GitHub Actions",
-      "FastAPI",
-      "Streamlit",
+      "Model Deployment & MLOps",
+      "Cross-Validation & Hyperparameter Tuning",
+      "A/B Testing & Experimentation",
+      "Exploratory Data Analysis",
+      "Agile / Scrum",
     ],
   },
 ];

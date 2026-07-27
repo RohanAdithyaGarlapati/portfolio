@@ -1,12 +1,12 @@
 const words = [
   "Machine Learning",
-  "LLM Systems",
-  "Evaluation",
+  "Predictive Analytics",
+  "Forecasting",
   "MLOps",
-  "Retrieval",
-  "Agents",
-  "Explainability",
-  "Optimization",
+  "Data Engineering",
+  "NLP",
+  "Experimentation",
+  "Visualization",
 ];
 
 export default function Marquee() {

@@ -40,8 +40,8 @@ export const groups: {
   {
     id: "ai",
     index: "A",
-    label: "AI and machine learning engineering",
-    note: "Retrieval, agents, training, serving, and applied modeling, each built with an evaluation harness rather than a demo script.",
+    label: "AI, machine learning, and data science",
+    note: "Retrieval, agents, training, serving, MLOps, and applied modeling, each built with an evaluation harness rather than a demo script.",
   },
   {
     id: "frontend",
@@ -53,7 +53,7 @@ export const groups: {
 
 export const projects: Project[] = [
   // ---------------------------------------------------------------------------
-  // AI AND MACHINE LEARNING ENGINEERING
+  // AI, MACHINE LEARNING, AND DATA SCIENCE
   // ---------------------------------------------------------------------------
   {
     slug: "veritas",
@@ -115,61 +115,103 @@ export const projects: Project[] = [
     featured: true,
   },
   {
-    slug: "ml-perf-sentinel",
-    title: "ml-perf-sentinel",
-    year: "2025",
+    slug: "ml-performance-regression-pipeline",
+    title: "ML Performance Regression Pipeline",
+    year: "2026",
     category: "MLOps",
     group: "ai",
     tagline:
-      "A performance regression pipeline that flags when a model quietly gets worse.",
+      "An end-to-end benchmarking pipeline that catches performance regressions before release.",
     summary:
-      "Two-stage statistical regression detection for ML performance, wired into CI with DuckDB, S3, GitHub Actions, and a Streamlit view.",
+      "Statistical regression detection over 2,800+ benchmark records with rolling baselines and Mann–Whitney U testing, wired into CI with DuckDB, S3, GitHub Actions, and a Streamlit dashboard.",
     overview: [
-      "ml-perf-sentinel watches machine learning performance over time and raises a flag when a model regresses. Rather than relying on a single threshold, it uses a two-stage statistical approach to separate real regressions from ordinary run-to-run noise.",
-      "Metrics are stored and queried with DuckDB, artifacts live in S3, and the whole check runs inside GitHub Actions so a regression can be caught as part of continuous integration rather than in production. A Streamlit view presents the history and current status in a form a team can read at a glance.",
-      "The result is an early-warning system for model quality that fits naturally into an existing engineering workflow.",
+      "This project is an end-to-end ML benchmarking pipeline that measures latency, throughput, and scalability across distributed workloads. Benchmark results are stored in Amazon S3 through interchangeable local and cloud storage backends, so the same pipeline runs identically on a laptop and in CI.",
+      "An automated ETL workflow validates and loads more than 2,800 benchmark records into DuckDB, eliminating duplicate executions and keeping the analytical dataset consistent across distributed CI pipeline reruns.",
+      "Regression detection is statistical rather than threshold-based: rolling baselines combined with Mann–Whitney U testing identified 16–19% latency degradations with accurate changepoint localization and minimal false positives. A Streamlit monitoring dashboard integrated with GitHub Actions provides automated regression validation, release-quality verification, and continuous benchmark reporting across multi-worker testing environments.",
     ],
     highlights: [
-      "Two-stage statistical regression detection to filter out noise.",
-      "DuckDB for metric storage and querying.",
-      "S3 for artifact storage.",
-      "GitHub Actions integration for CI-time checks.",
-      "Streamlit dashboard for history and status.",
+      "Latency, throughput, and scalability measured across distributed workloads.",
+      "2,800+ benchmark records validated and loaded into DuckDB with duplicate elimination.",
+      "Interchangeable local and Amazon S3 storage backends via boto3.",
+      "Rolling baselines with Mann–Whitney U testing catching 16–19% latency degradations.",
+      "Accurate changepoint localization with minimal false positives.",
+      "Streamlit dashboard wired into GitHub Actions for CI-time regression validation.",
+      "Tested with pytest across multi-worker environments.",
     ],
-    role: "Design and implementation of the detection pipeline and dashboard.",
-    stack: ["Python", "DuckDB", "S3", "GitHub Actions", "Streamlit"],
-    links: [],
+    role: "Design and implementation of the pipeline, statistical detection, and dashboard.",
+    stack: [
+      "Python",
+      "DuckDB",
+      "Amazon S3",
+      "boto3",
+      "GitHub Actions",
+      "pytest",
+      "Streamlit",
+    ],
+    links: [
+      { label: "GitHub", href: "https://github.com/RohanAdithyaGarlapati" },
+    ],
     featured: true,
   },
   {
     slug: "mini-search-engine",
     title: "Mini Search Engine",
-    year: "2025",
+    year: "2026",
     category: "Information Retrieval",
     group: "ai",
     tagline:
-      "A search engine built from first principles, with an inverted index and BM25 ranking.",
+      "A full-stack search engine built from first principles, with an inverted index and BM25 ranking.",
     summary:
-      "Inverted index and BM25 ranking written from scratch, served through FastAPI with a React front end and deployed live.",
+      "BM25 ranking and inverted indexing implemented from scratch, served through FastAPI with a React front end, containerized with Docker and deployed to the cloud.",
     overview: [
-      "Mini Search Engine implements the core of a search system from scratch. Documents are tokenized and stored in an inverted index, and queries are ranked with a BM25 scoring function rather than a black-box library, which makes the retrieval behavior transparent and tunable.",
-      "The index and ranking are served through a FastAPI backend, with a React front end for entering queries and browsing results. The whole application is containerized with Docker and deployed live so the ranking can be tried directly in a browser.",
-      "The project is a compact demonstration of information retrieval fundamentals connected to a working, deployed interface.",
+      "Mini Search Engine implements the core of a search system from first principles. Documents are tokenized with NLTK and stored in an inverted index, and queries are ranked with a BM25 scoring function written directly rather than imported from a search library, which makes the retrieval behavior transparent and tunable.",
+      "A FastAPI backend supports Boolean, phrase, and keyword searches, while a React front end delivers a responsive search experience with highlighted results and optimized query performance.",
+      "The application is containerized with Docker and deployed as cloud-hosted services, creating a portable environment that supports consistent development, testing, and production-ready deployment.",
     ],
     highlights: [
-      "Inverted index built from scratch.",
-      "BM25 ranking implemented directly rather than imported.",
-      "FastAPI backend with a React front end.",
-      "Containerized with Docker and deployed live.",
+      "Inverted index and BM25 ranking implemented from scratch.",
+      "Boolean, phrase, and keyword search modes.",
+      "FastAPI backend with a React front end and highlighted results.",
+      "NLTK-based tokenization and text processing.",
+      "Containerized with Docker and deployed to cloud-hosted services.",
     ],
     role: "Full build from indexing through ranking, API, and interface.",
-    stack: ["Python", "FastAPI", "React", "Docker"],
+    stack: ["Python", "FastAPI", "React", "NLTK", "Docker"],
     links: [
       { label: "Live site", href: "https://mini-search-engine-eta.vercel.app" },
       {
         label: "GitHub",
         href: "https://github.com/RohanAdithyaGarlapati/mini-search-engine",
       },
+    ],
+    featured: true,
+  },
+  {
+    slug: "deep-rl-cartpole",
+    title: "Deep RL — CartPole Balancing",
+    year: "2025",
+    category: "Reinforcement Learning",
+    group: "ai",
+    tagline:
+      "A Deep Q-Network that solves continuous-state CartPole with stable, reproducible training.",
+    summary:
+      "DQN in PyTorch with experience replay and target network synchronization, evaluated through reward tracking, hyperparameter optimization, and convergence analysis.",
+    overview: [
+      "This project implements a Deep Q-Network with PyTorch to solve the continuous-state CartPole environment from OpenAI Gymnasium. Experience replay decorrelates training samples and target network synchronization stabilizes learning, the two techniques that turn a naive Q-learner into a stable reinforcement learning agent.",
+      "Training performance is evaluated with reward tracking, hyperparameter optimization, and convergence analysis, improving learning stability across runs rather than relying on a single lucky seed.",
+      "Experimental findings are documented through reproducible training visualizations, so the learning behavior can be inspected and the results independently verified.",
+    ],
+    highlights: [
+      "Deep Q-Network implemented in PyTorch.",
+      "Experience replay and target network synchronization for stable learning.",
+      "Continuous-state CartPole environments solved via OpenAI Gymnasium.",
+      "Reward tracking, hyperparameter optimization, and convergence analysis.",
+      "Reproducible training visualizations documenting experimental findings.",
+    ],
+    role: "Implementation of the agent, training loop, and evaluation.",
+    stack: ["Python", "PyTorch", "OpenAI Gymnasium"],
+    links: [
+      { label: "GitHub", href: "https://github.com/RohanAdithyaGarlapati" },
     ],
     featured: true,
   },

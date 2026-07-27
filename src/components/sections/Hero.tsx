@@ -64,10 +64,7 @@ export default function Hero() {
           className="flex items-baseline justify-between gap-6 border-t border-line pt-4"
         >
           <span className="label">Portfolio, Edition 2026</span>
-          <span className="label hidden sm:block">
-            {profile.location} / {profile.availability}
-          </span>
-          <span className="label sm:hidden">{profile.location}</span>
+          <span className="label">{profile.availability}</span>
         </motion.div>
       </motion.div>
 
@@ -157,8 +154,8 @@ export default function Hero() {
           >
             <p className="label mb-2">Currently</p>
             <p className="max-w-[30ch] text-sm leading-relaxed text-muted">
-              Recently completed an MS in Data Intelligence at the University of
-              South Florida. Building new AI projects.
+              Data Scientist with 3+ years of experience. M.S. in Data
+              Intelligence, University of South Florida, Class of 2026.
             </p>
           </motion.div>
 

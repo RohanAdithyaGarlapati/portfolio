@@ -18,7 +18,7 @@ export default function Projects() {
           label="Selected Work"
           title="Projects"
           count={projects.length}
-          note="Machine learning, LLM, and interface work, grouped by discipline. More projects are in progress and will be added here."
+          note="Machine learning, data science, and interface work, grouped by discipline. More projects are in progress and will be added here."
         />
 
         {groups.map((group, gi) => {
