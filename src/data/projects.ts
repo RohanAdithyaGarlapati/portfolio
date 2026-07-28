@@ -188,7 +188,7 @@ export const projects: Project[] = [
   },
   {
     slug: "deep-rl-cartpole",
-    title: "Deep RL — CartPole Balancing",
+    title: "Deep RL CartPole Balancing",
     year: "2025",
     category: "Reinforcement Learning",
     group: "ai",

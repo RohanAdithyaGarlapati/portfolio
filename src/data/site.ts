@@ -12,7 +12,7 @@ export const profile = {
   positioning:
     "I build machine learning solutions and predictive analytics that turn data into better business decisions.",
   availability: "Open to remote and relocation",
-  email: "rohanadithyagarlapati@gmail.com",
+  email: "rohan.adithya.g@gmail.com",
   resumeHref: "/resume.pdf",
   about: [
     "I am a data scientist with more than three years of experience building machine learning solutions, predictive analytics models, and data-driven applications that improve business decision-making across customer analytics and forecasting initiatives.",
@@ -25,7 +25,7 @@ export const profile = {
       label: "LinkedIn",
       href: "https://www.linkedin.com/in/rohan-garlapati/",
     },
-    { label: "Email", href: "mailto:rohanadithyagarlapati@gmail.com" },
+    { label: "Email", href: "mailto:rohan.adithya.g@gmail.com" },
   ],
 };
 
@@ -37,25 +37,6 @@ export type Experience = {
 };
 
 export const experience: Experience[] = [
-  {
-    role: "Data Scientist / Analyst, Project Manager & Software Developer",
-    org: "KCC Capital",
-    period: "Dec 2025 – May 2026",
-    points: [
-      "Built Power BI dashboards that leadership used to guide investment decisions.",
-      "Developed the Donna AI product website in React.",
-      "Worked across data analysis, project management, and software development on the same initiatives.",
-    ],
-  },
-  {
-    role: "Microsoft Student Ambassador",
-    org: "University of South Florida",
-    period: "Jan 2026 – May 2026",
-    points: [
-      "Built AI agents with Microsoft Copilot Studio.",
-      "Ran cloud and AI workshops for the student community.",
-    ],
-  },
   {
     role: "Data Scientist",
     org: "Tiger Analytics",
