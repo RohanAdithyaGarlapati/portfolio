@@ -78,7 +78,7 @@ export const education: Education[] = [
   },
   {
     degree: "BTech, Computer Science & Engineering",
-    org: "Malla Reddy College of Engineering and Technology",
+    org: "Jawaharlal Nehru Technological University",
     period: "Aug 2020 – May 2024",
     detail: "GPA 3.6",
   },
